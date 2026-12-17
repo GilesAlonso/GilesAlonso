@@ -45,7 +45,7 @@ AppSheet • Google Apps Script • Google Sheets • Looker Studio
 
 ---
 
-### [Tabela de Procedimentos](https://PPI.pythonanywhere.com)
+### [Tabela de Procedimentos](https://sigtap.solvethis.qzz.io/)
 
 Reliable SIGTAP reference platform designed to keep Brazilian healthcare procedure data accessible even when official services are unavailable.
 
